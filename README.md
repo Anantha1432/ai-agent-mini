@@ -31,4 +31,5 @@ Example session:
 
 - `mini_agent.py` — the agent and its tools
 - `.gitignore`
+- `index.html` — web version with Cheaper Inference wired in
 - `README.md`
